@@ -2,6 +2,8 @@
 
 ReSource protects existing worlds across modpack updates, supplier-mod removals, and even a full uninstall of ReSource itself—covering placed ores, containers, offline players, machines, and digital storage networks.
 
+> **First-time migration duration:** Before changing any save data, ReSource automatically creates a full byte-verified backup and shows live progress (current stage, progress bar, percentage, and file/region counters in singleplayer; periodic `INFO` status lines in client and server logs). On large or older worlds with thousands of explored chunks, this one-time migration can take several minutes—do not close the game or server while it is running. Once finished, future loads open normally without re-migrating.
+
 ![ReSource World Migration UI dialog](https://raw.githubusercontent.com/LatroX-dev/ReSource/main/artwork/listing/screenshots/migration-ui-ingame.jpg)
 
 ---
@@ -72,8 +74,10 @@ ReSource captures the departing providers' active recipes, tags, and ore placeme
 
 ## Pack-Author Automated Upgrades (`auto_on_open` & `Import world`)
 
-For verified modpack updates where players upgrade from a known earlier pack version:
-- **Automatic in-place conversion on open:** Supply verified `config/resourceunified/direct-import/profile.json` (with `"auto_on_open": true`), `resourceunified-materials.json`, and `resourceunified-retained.zip`. When players open their existing save normally, ReSource verifies fingerprints, creates a byte-verified backup, converts the save before Minecraft loads it, and keeps the world's folder and name.
+For verified modpack updates where players upgrade from earlier pack versions:
+- **Automatic in-place conversion on open:** Supply verified `config/resourceunified/direct-import/profile.json` (with `"auto_on_open": true`), `resourceunified-materials.json`, and `resourceunified-retained.zip`. When players open their existing save normally, ReSource creates a byte-verified backup, displays live progress while converting the save before Minecraft loads it, and keeps the world's folder and name.
+- **Broad cross-version matching (`auto_match_mode`):** Set `"auto_match_mode": "providers"` when an update profile should automatically migrate saves from any earlier pack release carrying the retiring provider mods (even with grown `DataPacks`, custom `serverconfig/`, or extra player mods), while still skipping vanilla/unrelated worlds and already-migrated saves.
+- **Timeless profile IDs & `profile_aliases`:** Use a timeless `"profile"` identifier (without a version suffix) and list any older versioned profile IDs in `"profile_aliases"` so previously migrated saves stay recognized and upgradable.
 - **Manual copy import:** Leave `"auto_on_open": false` so singleplayer users can pick **Import world** in the world list (or set `-Dresourceunified.importWorld=/absolute/path/to/source/world` on a dedicated server) to create a separate playable copy alongside a verified backup under `.resourceunified-imports/<run>/`.
 - **Chained profile upgrades:** List earlier supported releases in `previous_material_profiles` (with `core_version`, `profile_sha256`, `mapping_sha256`, and `retained_sha256`) and guard custom variants with `source_identity_mods`.
 
