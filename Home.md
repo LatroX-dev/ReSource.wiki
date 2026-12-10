@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/LatroX-dev/ReSource/main/artwork/listing/resource-logo.png" alt="ReSource Logo" width="128" />
 </p>
 
-**ReSource** is a standalone ore, material, and worldgen unification mod for **Minecraft 26.1.2**, **NeoForge 26.1.2.130+**, and **Java 25**. It was developed for **[LatroX's Xtreme – Tech ReForging](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging)** alongside its sister mod **[ReMatter](https://www.curseforge.com/minecraft/mc-mods/rematter)**, and works completely standalone in any modpack with zero configuration required.
+**ReSource** is a standalone ore, material, and worldgen unification mod for **Minecraft 26.1.2**, **NeoForge 26.1.2.130+**, and **Java 25**. It was developed for **[LatroX's Xtreme – Tech ReForging](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging)** alongside its sister mod **[ReMatter](https://www.curseforge.com/minecraft/mc-mods/rematter)**, and works completely standalone in any modpack out of the box, with optional full pack configuration.
 
 ![ReSource pipeline overview](https://raw.githubusercontent.com/LatroX-dev/ReSource/main/artwork/listing/screenshots/unification-overview.jpg)
 
