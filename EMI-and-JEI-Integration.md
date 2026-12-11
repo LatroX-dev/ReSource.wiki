@@ -34,7 +34,8 @@ When ReSource hides a replaced item (such as Mekanism's Tin Ingot in favor of th
 
 ## Live Ore Generation Pages
 
-When `emi.worldgen_pages` is enabled (default `true`), ReSource reads the server's real active ore placements (including any active `config/resourceunified/worldgen.json` multipliers, Y-bands, and dimension filters) and publishes live **Ore Generation** pages in both EMI and JEI:
+When `emi.worldgen_pages` is enabled (default `true`), ReSource reads the server's real active ore placements (including any active `config/resourceunified/worldgen.json` multipliers, Y-bands, and dimension filters) and publishes live **Ore Generation** pages with interactive Y-level distribution graphs in both EMI and JEI:
+- **Interactive height-distribution graph:** Plots combined ore density from high Y (left) down to deep/negative Y (right), highlights the peak Y-level and Overworld deepslate boundary (`Y = 0`), and shows exact Y-level tooltips when hovering over the curve.
 - Automatically reflects `/reload` changes to `worldgen.json` and data packs.
 - Automatically hides itself when the pack declares `#resourceunified:externally_managed_materials` so external worldgen viewer mods or custom pack plugins never clash.
 

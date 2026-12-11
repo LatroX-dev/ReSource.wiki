@@ -23,10 +23,11 @@
 
 | Guide | What you will find |
 | --- | --- |
+| **[Material Catalog](Material-Catalog)** | Complete list of all 1,000+ built-in items and blocks across 215 material families, ore pickaxe tiers, standard & processing forms, and a full A–Z registry ID index. |
 | **[Configuration & Pack Profile](Configuration-and-Pack-Profile)** | Full `config/resourceunified/pack.json` schema, supplier selection, `unification_mode`, `protected_mods`, `protected_recipes`, component safety, multiplayer sync, and the in-game Config GUI. |
 | **[Central Ore & Worldgen Management](Central-Ore-and-Worldgen-Management)** | Native ore placement rules, `unify_single_provider_ores`, `config/resourceunified/worldgen.json`, target selectors, dimension/Y-range merging, ore replacement tags, and `/resourceunified scan-ores`. |
 | **[Custom Materials & Recipe Adapters](Custom-Materials-and-Recipe-Adapters)** | Declaring custom materials without Java, all 19 supported forms, built-in compatibility across 17 machine families, questbook-safe deduplication, and custom JSON/datapack `recipe_adapters`. |
-| **[EMI & JEI Integration](EMI-and-JEI-Integration)** | Sidebar hiding, `@mod` & `@/regex/` provider attribution, localized search aliases, slot & BoM tree projection, tag-page deduplication, and live server-synced Ore Generation pages. |
+| **[EMI & JEI Integration](EMI-and-JEI-Integration)** | Sidebar hiding, `@mod` & `@/regex/` provider attribution, localized search aliases, slot & BoM tree projection, tag-page deduplication, and interactive live Ore Generation graphs. |
 | **[World Migration & Storage Protection](World-Migration-and-Storage-Protection)** | Safe conversion of existing saves, automatic `auto_on_open` upgrades, `Import world`, `retirement.json`, reversible removal (`migrate remove`), and the full supported storage matrix. |
 | **[Commands, Diagnostics & Troubleshooting](Commands-Diagnostics-and-Troubleshooting)** | All `/resourceunified` commands, report and diagnostic JSON/CSV files, multiplayer mismatch checks, and troubleshooting steps. |
 | **[Developer API & Tags](Developer-API)** | `dev.latrox.resourceunified.api.ReSourceApi` reference (Java & [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs)) and every public block/item tag exposed by ReSource. |

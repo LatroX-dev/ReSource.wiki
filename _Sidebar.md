@@ -1,6 +1,7 @@
 ### ReSource Wiki
 
 - **[Home](Home)**
+- **[Material Catalog](Material-Catalog)**
 - **[Configuration & Pack Profile](Configuration-and-Pack-Profile)**
 - **[Central Ore & Worldgen Management](Central-Ore-and-Worldgen-Management)**
 - **[Custom Materials & Recipe Adapters](Custom-Materials-and-Recipe-Adapters)**
